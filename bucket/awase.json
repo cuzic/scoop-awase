@@ -1,10 +1,10 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "A simultaneous-keystroke keyboard remapper for NICOLA thumb shift and beyond",
   "homepage": "https://github.com/cuzic/awase",
   "license": "MIT OR Apache-2.0",
-  "url": "https://github.com/cuzic/awase/releases/download/v2.3.0/awase-2.3.0-x64.zip",
-  "hash": "sha256:048456b09c76fe9ce0b32c498131aa4db41adea4000035aa1e00bef16496a4e6",
+  "url": "https://github.com/cuzic/awase/releases/download/v2.4.0/awase-2.4.0-x64.zip",
+  "hash": "sha256:9c755652aa6691b355296a50b519bbf5422785fba3f379faeccb6c2e6bcfe252",
   "bin": [
     "awase.exe"
   ],
